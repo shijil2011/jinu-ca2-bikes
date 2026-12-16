@@ -12795,3 +12795,4 @@ run_at_utc,status,http_status,stations,rows_new,skipped,error
 2026-12-16T22:21:44Z,error,,,0,0,HTTPError: 503 Server Error:  for url: https://api.cyclocity.fr/contracts/dublin/gbfs/v3/station_status.json
 2026-12-16T22:24:46Z,error,,,0,0,HTTPError: 503 Server Error:  for url: https://api.cyclocity.fr/contracts/dublin/gbfs/v3/station_status.json
 2026-12-16T22:27:47Z,error,,,0,0,HTTPError: 503 Server Error:  for url: https://api.cyclocity.fr/contracts/dublin/gbfs/v3/station_status.json
+2026-12-16T22:31:36Z,error,,,0,0,HTTPError: 503 Server Error:  for url: https://api.cyclocity.fr/contracts/dublin/gbfs/v3/station_status.json
